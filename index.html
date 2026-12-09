@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Being There Isn&#39;t Enough</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* airport wayfinding: ink, paper, signal yellow, route teal. One column, stops along a trip. */
+:root{--bg:#f4f6f8;--card:#ffffff;--ink:#15233b;--soft:#4b5a72;--line:#d5dce6;--sign:#ffcc33;--signink:#15233b;--route:#0f6d70;--band:#15233b;--bandink:#f4f6f8;--display:'Bricolage Grotesque',Trebuchet MS,sans-serif;--body:'Source Sans 3',Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1626;--card:#17223a;--ink:#eef2f8;--soft:#b4c0d4;--line:#2c3a58;--route:#5fc4c4;--band:#070d19;--bandink:#eef2f8}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1626;--card:#17223a;--ink:#eef2f8;--soft:#b4c0d4;--line:#2c3a58;--route:#5fc4c4;--band:#070d19;--bandink:#eef2f8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 var(--body)}
+h1,h2,h3{font-family:var(--display);line-height:1.12;margin:0 0 .5em;text-wrap:balance}h2{font-size:2.1rem}h3{font-size:1.25rem}p{margin:0 0 1em;max-width:66ch}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}section{padding:56px 0;scroll-margin-top:56px}a{color:var(--route)}.cite{color:var(--soft);font-size:.85em}
+button{font:600 1rem var(--body);cursor:pointer}:focus-visible{outline:3px solid var(--route);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:var(--bandink);padding:56px 0 40px}header h1{font-size:clamp(2.6rem,8vw,4.6rem);max-width:12ch}
+header .for{display:inline-block;background:var(--sign);color:var(--signink);padding:4px 12px;font-weight:700}
+.guess{margin-top:28px;background:var(--card);color:var(--ink);border-radius:10px;padding:24px;border-top:8px solid var(--sign)}
+.guess input{width:100%;accent-color:var(--route)}.guess output{font:700 2.6rem var(--display);font-variant-numeric:tabular-nums}
+.btn{background:var(--sign);color:var(--signink);border:0;border-radius:6px;padding:10px 18px}
+.bars{display:grid;gap:8px;margin:16px 0}.bar{display:grid;grid-template-columns:minmax(110px,170px) 1fr 48px;gap:10px;align-items:center}.bar i{display:block;height:18px;background:var(--route);border-radius:3px}
+nav{position:sticky;top:0;z-index:5;background:var(--sign);overflow-x:auto}nav .wrap{display:flex;gap:22px;padding-block:10px;white-space:nowrap}nav a{color:var(--signink);font-weight:700;text-decoration:none}
+</style>
+<header><div class="wrap">
+<span class="for">For college students going abroad to learn a language in the next 6–12 months</span>
+<h1 style="margin-top:18px">Being there isn’t enough</h1>
+<p>A research-based guide to what you can do before you leave and while you’re there, so living abroad actually turns into learning.</p>
+<div class="guess">
+<h3>Guess first</h3>
+<p><label for="g">Out of 100 U.S. students who study abroad, how many measurably improve their speaking?</label></p>
+<output id="gv">90</output>
+<input id="g" type="range" min="0" max="100" value="90">
+<button class="btn" id="gb">Check my guess</button>
+<div id="gr" hidden aria-live="polite">
+<p id="gm" style="margin-top:16px;font-weight:700"></p>
+<div class="bars">
+<div class="bar"><span>Studied abroad</span><span><i style="width:65%"></i></span><b>65</b></div>
+<div class="bar"><span>Did not go</span><span><i style="width:43%"></i></span><b>43</b></div>
+</div>
+<p>Going helps. It is still no guarantee: about 24 in 100 students abroad showed no change and 10 scored lower. <span class="cite">(Vande Berg et al., 2009)</span></p>
+</div>
+</div>
+</div></header>
+<nav aria-label="Sections"><div class="wrap"><a href="#why">Why</a><a href="#reality">Expectations</a><a href="#before">Before you go</a><a href="#there">While there</a><a href="#hard">Hard parts</a><a href="#plan">Your plan</a><a href="#quiz">Quiz</a><a href="#sources">Sources</a></div></nav>
+
+<main class="wrap">
+
+<style>
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}.box p:last-child{margin:0}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+</style>
+<section id="why">
+<h2>Why this matters</h2>
+<p>Speaking another language is useful for work and for life, and the U.S. struggles to teach it. Fewer than 1 in 100 American adults are proficient in a language they studied in a U.S. classroom. <span class="cite">(Friedman, 2015)</span> Studying abroad looks like the fix. It can be a big step, if you know how languages are learned.</p>
+<p>Researchers in <b>second language acquisition</b> (the study of how people learn additional languages) point to three ingredients:</p>
+<div class="three">
+<div class="box"><h3>Input you understand</h3><p><b>Comprehensible input</b> is language you can mostly follow that is a little above your level. <span class="cite">(Krashen, 1982)</span></p></div>
+<div class="box"><h3>Talking back and forth</h3><p><b>Interaction</b> makes you produce the language and sort out confusion with another person.</p></div>
+<div class="box"><h3>Noticing your gaps</h3><p><b>Corrective feedback</b> is when someone signals or fixes a mistake, so you can see it. <span class="cite">(Bryfonski &amp; Sanz, 2018)</span></p></div>
+</div>
+<p style="margin-top:20px">A new country puts all three nearby. It does not hand them to you. You can spend a semester abroad speaking English with American friends and nodding through dinner. A large study of U.S. students concluded that exposure is necessary but not sufficient. <span class="cite">(Vande Berg et al., 2009)</span></p>
+<h3 style="margin-top:36px">Two people, one language, very different endings</h3>
+<div class="people">
+<div class="box"><h3>Alice</h3><p>Started French in fifth grade, joined a summer immersion program at 14, and later spent two school years in French-speaking places. She went on to earn a doctorate in French.</p></div>
+<div class="box"><h3>Richard</h3><p>Read French philosophy for decades, then at 55 set out to speak it. He took tutoring and classes, including in Paris, failed a course exam and left discouraged.</p></div>
+</div>
+<p style="margin-top:16px">These are real memoirists, Alice Kaplan and Richard Watson. Age, history, aptitude, motivation and anxiety could all play a part, and no single one explains the difference. <span class="cite">(Ortega, 2013)</span></p>
+</section>
+
+<style>
+.flip{width:100%;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-left:8px solid var(--sign);border-radius:8px;padding:18px 20px;margin-bottom:12px;font:400 1rem var(--body)}
+.flip b{font:700 1.2rem var(--display);display:block}.flip .ans{display:block;margin-top:10px}.flip .ans[hidden]{display:none}.flip small{color:var(--route);font-weight:700}
+</style>
+<section id="reality">
+<h2>What you expect vs. what happens</h2>
+<p>Tap an expectation to see what research found.</p>
+<button class="flip" aria-expanded="false"><b>“I’ll just soak up the language.”</b><small>Show reality</small><span class="ans" hidden>What you do and how your program is designed matter, not only where you are. <span class="cite">(Vande Berg et al., 2009)</span></span></button>
+<button class="flip" aria-expanded="false"><b>“I’ll come home fluent.”</b><small>Show reality</small><span class="ans" hidden>In a study of 152 students, most gained one step on a speaking scale or none over a semester. About 1 in 3 said they learned less than they expected. <span class="cite">(Di Silvio et al., 2014)</span></span></button>
+<button class="flip" aria-expanded="false"><b>“I’ll be talking with locals all the time.”</b><small>Show reality</small><span class="ans" hidden>Students studying Arabic in Egypt pictured themselves as cultural bridges and dedicated learners, but the groups they actually joined did not always let them act that way. Living near locals did not guarantee regular conversation. <span class="cite">(Trentman, 2013)</span></span></button>
+<button class="flip" aria-expanded="false"><b>“My host family will do the teaching.”</b><small>Show reality</small><span class="ans" hidden>Host families correct you and help you work out meaning, but long conversations are harder when your level is low. <span class="cite">(Strawbridge, 2025)</span></span></button>
+<button class="flip" aria-expanded="false"><b>“If my test score doesn’t move, I learned nothing.”</b><small>Show reality</small><span class="ans" hidden>Results vary a lot between students. Skills such as fluency and pronunciation often improve even when an overall proficiency rating does not. <span class="cite">(Isabelli-García et al., 2018)</span></span></button>
+</section>
+
+<style>
+.route{list-style:none;margin:0;padding:0 0 0 28px;border-left:4px dashed var(--route)}.route li{position:relative;margin-bottom:28px}.route li::before{content:"";position:absolute;left:-40px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--sign);border:4px solid var(--route)}
+.when{font-weight:700;color:var(--route)}
+</style>
+<section id="before">
+<h2>Before you go</h2>
+<ol class="route">
+<li><div class="when">6–12 months out</div><h3>Build a base you can stand on</h3><p>Listen and read every day: shows, podcasts, graded readers. Pick things you mostly understand. Your level matters: stronger students talked more with their host families. <span class="cite">(Strawbridge, 2025)</span></p>
+<p><b>Do this:</b> 20 minutes of understandable listening a day.</p></li>
+<li><div class="when">6 months out</div><h3>Use an app often, and know its limits</h3><p>Researchers followed 287 Duolingo learners of Spanish or French for six months (adults, average age 44, not college students). Finishing lessons and reviews often tracked progress more reliably than total minutes. Gains were modest and most people stayed at beginner level. The study was funded by a Duolingo grant. <span class="cite">(Sudina &amp; Plonsky, 2024)</span></p>
+<p><b>Do this:</b> one short lesson plus one review each day, as a warm-up to real practice.</p></li>
+<li><div class="when">3 months out</div><h3>Know your why</h3><p><b>Motivation</b> explains why you do something, how hard you try and how long you stick with it. One idea is your <b>ideal L2 self</b>: the person you want to be in your second language (L2). Picturing that person and writing an action plan has shown promise, though the evidence is not yet from tightly controlled experiments. <span class="cite">(Papi &amp; Hiver, 2022)</span></p>
+<p><b>Do this:</b> fill in <a href="#plan">your plan</a> below.</p></li>
+<li><div class="when">1 month out</div><h3>Prepare for the culture</h3><p>Orientation before departure that covered culture was linked to slightly better language gains. <span class="cite">(Vande Berg et al., 2009)</span></p>
+<p><b>Do this:</b> ask your program how host families, meals and house rules usually work.</p></li>
+</ol>
+<div class="box"><h3>“I’m not a language person”</h3><p><b>Aptitude</b> is a knack for picking up languages. Test scores explain only about 16–36% of the differences in things like course grades. <span class="cite">(Ortega, 2013)</span></p></div>
+</section>
+
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.tabs button{background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:999px;padding:8px 16px}.tabs button[aria-pressed="true"]{background:var(--sign);color:var(--signink);border-color:var(--sign)}
+.talk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:12px 0 20px}.say{background:var(--bg);border-radius:14px;padding:10px 16px;margin:8px 0;max-width:80%}.say.me{margin-left:auto;background:var(--sign);color:var(--signink)}
+</style>
+<section id="there">
+<h2>While you’re there</h2>
+<h3>Who will you talk to today?</h3>
+<p>Different people give you different practice. Researchers analyzed 13 hours of conversations recorded by 15 students in Spain. <span class="cite">(Strawbridge, 2025)</span></p>
+<div class="tabs" role="group" aria-label="Conversation partner"><button data-w="0" aria-pressed="true">Host family</button><button data-w="1" aria-pressed="false">Local peers</button><button data-w="2" aria-pressed="false">Fellow learners</button></div>
+<div class="box" aria-live="polite"><h3 id="wt">Host family</h3><p id="wg">Frequent corrections and lots of working out what each other means. Students who talked with them more often also spoke longer.</p><p><b>Try this:</b> <span id="wd">Eat meals with them and bring one story or question to the table.</span></p></div>
+<p style="margin-top:24px"><b>Corrections in a 15-minute conversation</b></p>
+<div class="bars">
+<div class="bar"><span>Local peers</span><span><i style="width:93%"></i></span><b>2.8</b></div>
+<div class="bar"><span>Host family</span><span><i style="width:77%"></i></span><b>2.3</b></div>
+<div class="bar"><span>Fellow learners</span><span><i style="width:23%"></i></span><b>0.7</b></div>
+</div>
+<p class="cite">Local peers in that study were mostly language exchange partners. Students did the most talking with fellow learners.</p>
+<h3 style="margin-top:36px">What a useful correction looks like</h3>
+<div class="talk">
+<div class="say me">Student, talking about a coffee machine, calls one serving a <i>copa</i>.</div>
+<div class="say">Local speaker: a <i>copa</i> is a glass for wine. For coffee, say <i>taza</i> (cup).</div>
+</div>
+<p>This retells a moment from conversation groups in Barcelona. About four months later, a small group of students recalled about half of the quizzed items (10 of 21) from these exchanges. <span class="cite">(Bryfonski &amp; Sanz, 2018)</span></p>
+<h3 style="margin-top:36px">Four ways to meet people</h3>
+<div class="three">
+<div class="box"><h3>Say hi, then ask for introductions</h3><p>Starting conversations with strangers and meeting friends of friends were the most common ways 71 Arabic learners built networks. <span class="cite">(Dewey, Ring et al., 2013)</span></p></div>
+<div class="box"><h3>Set a daily talking goal</h3><p>Those students found a requirement to speak with locals two hours a day especially helpful. <span class="cite">(Dewey, Ring et al., 2013)</span></p></div>
+<div class="box"><h3>Join something</h3><p>In a study of 30 students in Morocco and Jordan, closer friendships and contact beyond the host family went with larger self-reported gains. The researchers suggest options like a club or an internship. <span class="cite">(Dewey, Belnap &amp; Hillstrom, 2013)</span></p></div>
+<div class="box"><h3>Take a class in the language</h3><p>Students who took subject courses taught in the language showed greater speaking gains. <span class="cite">(Vande Berg et al., 2009)</span></p></div>
+</div>
+</section>
+
+<section id="hard">
+<h2>The hard parts, and what to do</h2>
+<div class="people">
+<div class="box"><h3>“My heart races when I have to speak.”</h3><p><b>Language anxiety</b> is nervousness about learning or using a language. Across about 20,000 learners, more anxiety went with weaker performance (a moderate link, not proof of cause), and it can push you to avoid talking.</p><p><b>Try:</b> expect it, start with low-stakes chats and build in things you enjoy. <span class="cite">(MacIntyre &amp; Wang, 2022)</span></p></div>
+<div class="box"><h3>“Nobody corrects me anymore.”</h3><p>Over six weeks in Barcelona, both locals and classmates gave less correction as time went on. That may partly be progress, since students said talk felt more natural.</p><p><b>Try:</b> ask your conversation partners to keep correcting you. <span class="cite">(Bryfonski &amp; Sanz, 2018)</span></p></div>
+<div class="box"><h3>“People treat me differently than I expected.”</h3><p>Gender, ethnicity or simply being a foreigner can shape how you are received.</p><p><b>Try:</b> talk it through with program staff before you pull back. <span class="cite">(Di Silvio et al., 2014)</span></p></div>
+<div class="box"><h3>“I only hang out with other Americans.”</h3><p>They are comfortable and let you talk a lot, but rarely correct you.</p><p><b>Try:</b> keep those friends, use the language together and add one local activity a week. <span class="cite">(Strawbridge, 2025)</span></p></div>
+</div>
+</section>
+
+<style>
+.plan label{display:block;font-weight:700;margin:0 0 4px}.plan input[type=text],.plan select,.plan textarea{width:100%;font:inherit;padding:10px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:14px}
+.sheet{scroll-margin-top:60px;margin-top:20px;background:var(--card);border:1px solid var(--line);border-top:10px solid var(--sign);border-radius:10px;padding:24px}
+.sheet h4{font:700 1.15rem var(--display);margin:28px 0 4px;padding-bottom:6px;border-bottom:3px solid var(--route)}
+.sheet .goal{background:var(--bg);border-left:6px solid var(--sign);padding:12px 16px;font-size:1.1rem}
+.task{display:grid;grid-template-columns:22px minmax(90px,130px) 1fr;gap:10px;align-items:start;padding:9px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.task input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--route)}.task b{color:var(--route)}.task input:checked~span{text-decoration:line-through;color:var(--soft)}
+.day,.ifthen{display:grid;grid-template-columns:minmax(90px,130px) 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}.ifthen{grid-template-columns:minmax(120px,240px) 1fr}
+@media (max-width:520px){.task{grid-template-columns:22px 1fr}.task b{grid-column:2}.task span{grid-column:2}.day,.ifthen{grid-template-columns:1fr;gap:2px}}
+</style>
+<section id="plan">
+<h2>Build your plan</h2>
+<p>Answer a few questions. You’ll get a timeline for before you leave, your first two weeks, a normal week abroad and check-ins to see your progress.</p>
+<div class="box plan">
+<label for="p-self">By the end, I want to be someone who can…</label><textarea id="p-self" rows="2" style="margin-bottom:14px" placeholder="joke around at dinner and make a local friend"></textarea>
+<div class="fields">
+<div><label for="p-lang">Language</label><input type="text" id="p-lang" placeholder="Spanish"></div>
+<div><label for="p-city">City or country</label><input type="text" id="p-city" placeholder="Barcelona"></div>
+<div><label for="p-when">When do you leave?</label><select id="p-when"><option value="6">In 6 months or more</option><option value="3" selected>In about 3 months</option><option value="1">In about 1 month</option></select></div>
+<div><label for="p-level">Your level now</label><select id="p-level"><option value="beg">Beginner</option><option value="int" selected>Intermediate</option><option value="adv">Advanced</option></select></div>
+<div><label for="p-min">Time a day before you leave</label><select id="p-min"><option value="15">15 minutes</option><option value="30" selected>30 minutes</option><option value="45">45 minutes</option></select></div>
+<div><label for="p-home">Where will you live?</label><select id="p-home"><option value="host">With a host family</option><option value="local">With local roommates</option><option value="intl">With other international students</option></select></div>
+<div><label for="p-fun">Something you enjoy</label><select id="p-fun"><option value="sport">Sports or fitness</option><option value="music">Music</option><option value="food">Cooking and food</option><option value="help">Volunteering</option><option value="games">Games or trivia</option></select></div>
+<div><label for="p-worry">Your biggest worry</label><select id="p-worry"><option value="nerves">Feeling nervous when I speak</option><option value="meet">Meeting local people</option><option value="correct">Nobody correcting me</option><option value="apt">“I’m not a language person”</option></select></div>
+</div>
+<p style="margin-top:14px"><button class="btn" id="mk">Make my plan</button></p>
+</div>
+<div id="po" class="sheet" hidden>
+<div id="sheet"></div>
+<p style="margin-top:20px"><button class="btn" id="cp">Copy plan</button> <span id="cm" aria-live="polite"></span></p>
+<p class="cite">Tick steps off as you go. This browser remembers them if it allows saving. The steps are suggestions built on the research above, not a tested program.</p>
+<p class="cite">Using this outside of class: read it before you leave, then bring your copied plan to a study abroad advisor or language instructor to compare it with other students' plans and revise it.</p>
+<textarea id="pt" rows="8" readonly hidden aria-label="Plan as text"></textarea>
+</div>
+</section>
+
+<style>
+.q{margin-bottom:20px}.q button{display:block;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:6px;padding:9px 14px;margin:6px 0;font-weight:400}.q button.ok{border-color:var(--route);font-weight:700}.q button.no{border-style:dashed}
+</style>
+<section id="quiz">
+<h2>Check yourself</h2>
+<div id="qz"></div>
+</section>
+
+<style>
+#sources li{margin-bottom:10px;font-size:.95rem}
+</style>
+<section id="sources">
+<h2>Sources</h2>
+<h3>Course readings</h3>
+<ul>
+<li>Bryfonski, L., &amp; Sanz, C. (2018). Opportunities for corrective feedback during study abroad: A mixed methods approach. <a href="https://doi.org/10.1017/S0267190518000016"><i>Annual Review of Applied Linguistics, 38</i>, 1–32</a>.</li>
+<li>Di Silvio, F., Donovan, A., &amp; Malone, M. E. (2014). The effect of study abroad homestay placements: Participant perspectives and oral proficiency gains. <a href="https://doi.org/10.1111/flan.12064"><i>Foreign Language Annals, 47</i>(1), 168–188</a>.</li>
+<li>Friedman, A. (2015, May 10). America’s lacking language skills. <a href="https://www.theatlantic.com/education/archive/2015/05/filling-americas-language-education-potholes/392876/"><i>The Atlantic</i></a>.</li>
+<li>MacIntyre, P. D., &amp; Wang, L. (2022). Anxiety. In <i>The Routledge handbook of second language acquisition and individual differences</i> (pp. 175–189). Routledge.</li>
+<li>Ortega, L. (2013). <i>Understanding second language acquisition</i>. Routledge.</li>
+<li>Papi, M., &amp; Hiver, P. (2022). Motivation. In <i>The Routledge handbook of second language acquisition and individual differences</i> (pp. 113–127). Routledge.</li>
+<li>Strawbridge, T. (2025). Conversations abroad: The effect of interlocutor type, relationship quality, and L2 proficiency on interaction in naturalistic settings. <a href="https://doi.org/10.1111/modl.12997"><i>The Modern Language Journal</i></a>.</li>
+<li>Sudina, E., &amp; Plonsky, L. (2024). The effects of frequency, duration, and intensity on L2 learning through Duolingo: A natural experiment. <a href="https://doi.org/10.1075/jsls.00021.plo"><i>Journal of Second Language Studies, 7</i>(1), 1–43</a>.</li>
+</ul>
+<h3>Additional research</h3>
+<ul>
+<li>Dewey, D. P., Belnap, R. K., &amp; Hillstrom, R. (2013). Social network development, language use, and language acquisition during study abroad: Arabic language learners’ perspectives. <a href="https://doi.org/10.36366/frontiers.v22i1.320"><i>Frontiers: The Interdisciplinary Journal of Study Abroad, 22</i>, 84–110</a>.</li>
+<li>Dewey, D. P., Ring, S., Gardner, D., &amp; Belnap, R. K. (2013). Social network formation and development during study abroad in the Middle East. <a href="https://doi.org/10.1016/j.system.2013.02.004"><i>System, 41</i>(2), 269–282</a>.</li>
+<li>Isabelli-García, C., Bown, J., Plews, J. L., &amp; Dewey, D. P. (2018). Language learning and study abroad. <a href="https://doi.org/10.1017/S026144481800023X"><i>Language Teaching, 51</i>(4), 439–484</a>.</li>
+<li>Krashen, S. D. (1982). <i>Principles and practice in second language acquisition</i>. Pergamon.</li>
+<li>Trentman, E. (2013). Imagined communities and language learning during study abroad: Arabic learners in Egypt. <a href="https://doi.org/10.1111/flan.12054"><i>Foreign Language Annals, 46</i>(4), 545–564</a>.</li>
+<li>Vande Berg, M., Connor-Linton, J., &amp; Paige, R. M. (2009). The Georgetown Consortium Project: Interventions for student learning abroad. <a href="https://doi.org/10.36366/frontiers.v18i1.251"><i>Frontiers: The Interdisciplinary Journal of Study Abroad, 18</i>(1), 1–75</a>.</li>
+</ul>
+</section>
+</main>
+
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+$('g').oninput=function(){$('gv').textContent=this.value};
+$('gb').onclick=function(){var v=+$('g').value,d=v-65;$('gm').textContent=Math.abs(d)<=5?'Close! The answer is about 65.':'The answer is about 65. You guessed '+Math.abs(d)+(d>0?' too high.':' too low.');$('gr').hidden=false};
+document.querySelectorAll('.flip').forEach(function(b){b.onclick=function(){var a=b.querySelector('.ans');a.hidden=!a.hidden;b.setAttribute('aria-expanded',String(!a.hidden));b.querySelector('small').textContent=a.hidden?'Show reality':'Hide'}});
+var W=[['Host family','Frequent corrections and lots of working out what each other means. Students who talked with them more often also spoke longer.','Eat meals with them and bring one story or question to the table.'],
+['Local peers','The most corrections, plus working out meaning. Most of these partners were in a language exchange.','Find an exchange partner and ask them to correct two or three things each time.'],
+['Fellow learners','By far the most speaking time and help finding words, with few corrections.','Practice in the new language together, then take what you practiced to a local.']];
+var tabs=document.querySelectorAll('.tabs button');
+tabs.forEach(function(b){b.onclick=function(){tabs.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});var w=W[+b.dataset.w];$('wt').textContent=w[0];$('wg').textContent=w[1];$('wd').textContent=w[2]}});
+var ids=['p-lang','p-city','p-when','p-level','p-min','p-home','p-fun','p-worry','p-self'],done={},made=false,P;
+function save(){var o={done:done,made:made};ids.forEach(function(i){o[i]=$(i).value});try{localStorage.setItem('plan',JSON.stringify(o))}catch(e){}}
+function build(){
+var v={};ids.forEach(function(i){v[i.slice(2)]=$(i).value.trim()});
+var lang=v.lang||'the language',city=v.city,min=v.min,lv=v.level;
+var listen={beg:'slow podcasts or kids’ shows',int:'a show or podcast you can mostly follow',adv:'news, interviews or talk shows'}[lv];
+var talk={beg:'15 minutes',int:'30 minutes',adv:'an hour'}[lv];
+var fun={sport:['a local team, gym class or running group','sports'],music:['a choir, jam night or music group','music'],food:['a cooking class or market tour in '+lang,'food'],help:['a regular volunteer shift','volunteering'],games:['a board game or trivia night','games']}[v.fun];
+var home={host:['Eat with your host family and bring one story or question','Ask your host family how they say things you couldn’t today'],local:['Cook or eat with your roommates in '+lang,'Invite a roommate for coffee or an errand'],intl:['Meet a language exchange partner and swap half an hour each','Pick one meal with classmates where you only use '+lang]}[v.home];
+var L=['listen','Daily',min+' minutes: '+listen+(min==='15'?'':', then say out loud what happened')],before;
+if(v.when==='6')before=[[L[0],L[1],L[2]],['class','6 months out','Take or keep taking a '+lang+' class'],['app','6 months out','Add a short app lesson and review each day, as a warm-up'],['partner','3 months out','Find an online conversation partner and talk once a week'],['culture','1 month out','Ask your program how meals, house rules and greetings work']];
+else if(v.when==='3')before=[[L[0],L[1],L[2]],['app','This week','Add a short app lesson and review each day, as a warm-up'],['partner','2 months out','Find a conversation partner and talk once a week'],['phrases','6 weeks out','Practice introducing yourself and asking someone to correct you'],['culture','1 month out','Ask your program how meals, house rules and greetings work']];
+else before=[[L[0],L[1],L[2]],['phrases','This week','Practice introducing yourself and asking someone to correct you'],['culture','2 weeks out','Ask your program how meals, house rules and greetings work'],['find','1 week out','Look up '+fun[0]+(city?' in '+city:' where you’ll be')]];
+before.push(['rec0','Last week','Record yourself talking about your life for 2 minutes. Keep it.']);
+var first=[['rule','Day 1',home[0]],['ask','Days 2–3','Tell the people you meet: “Please correct me.”'],['join','Week 1','Sign up for '+fun[0]],['daily','Every day',talk+' of talking with local people, even in small pieces'],['intro','Week 2','Ask one person to introduce you to a friend']];
+var week=[['Monday',home[0]],['Tuesday','Go to your '+fun[1]+' activity and learn one new person’s name'],['Wednesday',v.home==='intl'?'Ask a shop worker, barista or neighbor one real question':'Meet a local peer or exchange partner and ask for 3 corrections'],['Thursday',home[1]],['Friday','Make a weekend plan with someone, or ask for an introduction'],['Saturday','Go out with classmates and stay in '+lang+' for one full hour'],['Sunday','Review the week’s corrections and new words for 15 minutes']];
+var W={nerves:['I freeze or my heart races','Expect it. Start with a low-stakes chat, like ordering or asking directions, with one question ready.'],meet:['I’m not meeting locals','Go back to the same place every week and ask people you know for introductions.'],correct:['Nobody corrects me','Say which thing to listen for today, such as verb endings or word choice.'],apt:['I feel like I’m just bad at this','Aptitude is only part of it. Play your first recording and compare.']};
+var ifs=[W[v.worry]];
+ifs.push(['I’ve spoken English all day','Do one short errand or conversation in '+lang+' before bed.']);
+if(v.worry!=='correct')ifs.push(['People stop correcting me','Ask them again, and name one thing to listen for.']);
+ifs.push(['I feel out of place or unwelcome','Talk with program staff before you pull back.']);
+var checks=[['w4','Week 4','Record the same 2 minutes. Are you pausing less?'],['w8','Week 8','Record again. Which routine step have you skipped, and why?'],['end','Last week','Record once more and compare all of them with your goal.']];
+return {title:'My '+(v.lang?v.lang+' ':'language ')+'plan'+(city?' for '+city:''),goal:'By the end, I want to be someone who can '+(v.self||'hold a real conversation')+'.',before:before,first:first,week:week,ifs:ifs,checks:checks};
+}
+function el(t,txt,c){var e=document.createElement(t);if(txt)e.textContent=txt;if(c)e.className=c;return e}
+function render(){
+P=build();var h=$('sheet');h.textContent='';h.appendChild(el('h3',P.title));h.appendChild(el('p',P.goal,'goal'));
+function tasks(title,list,pre){h.appendChild(el('h4',title));list.forEach(function(t){var key=pre+t[0],l=el('label','','task'),c=el('input');c.type='checkbox';c.checked=!!done[key];c.onchange=function(){done[key]=c.checked;save()};l.appendChild(c);l.appendChild(el('b',t[1]));l.appendChild(el('span',t[2]));h.appendChild(l)})}
+function rows(title,list,cls){h.appendChild(el('h4',title));list.forEach(function(r){var d=el('div','',cls);d.appendChild(el('b',r[0]));d.appendChild(el('span',r[1]));h.appendChild(d)})}
+tasks('1. Before you leave',P.before,'b-');
+tasks('2. Your first two weeks',P.first,'f-');
+rows('3. A normal week abroad',P.week,'day');
+rows('4. If this happens, do this',P.ifs,'ifthen');
+tasks('5. Check your progress',P.checks,'c-');
+$('po').hidden=false;$('pt').hidden=true;$('cm').textContent='';
+}
+function asText(){
+function t(title,list,pre){return title+'\n'+list.map(function(x){return (done[pre+x[0]]?'[x] ':'[ ] ')+x[1]+': '+x[2]}).join('\n')}
+function r(title,list){return title+'\n'+list.map(function(x){return x[0]+': '+x[1]}).join('\n')}
+return [P.title.toUpperCase(),P.goal,t('BEFORE YOU LEAVE',P.before,'b-'),t('FIRST TWO WEEKS',P.first,'f-'),r('A NORMAL WEEK ABROAD',P.week),r('IF THIS HAPPENS, DO THIS',P.ifs),t('CHECK YOUR PROGRESS',P.checks,'c-')].join('\n\n');
+}
+try{var o=JSON.parse(localStorage.getItem('plan')||'null');if(o){ids.forEach(function(i){if(o[i])$(i).value=o[i]});done=o.done||{};made=!!o.made;if(made)render()}}catch(e){}
+$('mk').onclick=function(){made=true;render();save();$('po').scrollIntoView({block:'start'})};
+$('cp').onclick=function(){var text=asText(),fail=function(){$('pt').hidden=false;$('pt').value=text;$('pt').select();$('cm').textContent='Text selected below. Copy it with your keyboard or menu.'};try{navigator.clipboard.writeText(text).then(function(){$('cm').textContent='Copied.'},fail)}catch(e){fail()}};
+var Q=[['Which is “comprehensible input”?',['Any audio in the language, even if you understand none of it','Language you mostly understand that is a bit above your level','Grammar rules explained in English'],1,'You learn from language you can mostly follow.'],
+['Who is likely to correct you most?',['Fellow learners','Local peers and host families','No one corrects anyone'],1,'Fellow learners give you talking time. Locals give you more feedback.'],
+['You feel anxious about speaking. What helps?',['Wait until you feel ready','Expect the nerves and talk anyway, in low-stakes settings','Stick to English until it passes'],1,'Avoiding conversation takes away the practice you need.'],
+['What is the best way to use a language app?',['One long session each month','Short, frequent lessons and reviews, alongside real practice','Instead of talking to people'],1,'Frequency and review mattered, and an app is only a warm-up.']];
+Q.forEach(function(q){var d=document.createElement('div');d.className='box q';var h=document.createElement('h3');h.textContent=q[0];d.appendChild(h);var fb=document.createElement('p');fb.setAttribute('aria-live','polite');
+q[1].forEach(function(t,i){var b=document.createElement('button');b.textContent=t;b.onclick=function(){d.querySelectorAll('button').forEach(function(x){x.className=''});b.className=i===q[2]?'ok':'no';fb.textContent=(i===q[2]?'Correct. ':'Not quite, try again. ')+(i===q[2]?q[3]:'')};d.appendChild(b)});d.appendChild(fb);$('qz').appendChild(d)});
+})();
+</script>
+</body>
+</html>
